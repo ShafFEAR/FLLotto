@@ -1,7 +1,7 @@
 {
   "source": "https://www.lottery.net/florida/scratch-offs",
   "note": "Data aggregated from public Florida Lottery figures; not the official site itself.",
-  "scraped_at": "2026-12-06T21:03:35.712698+00:00",
+  "scraped_at": "2026-12-11T06:22:56.611606+00:00",
   "games": [
     {
       "name": "Easy Money",
@@ -153,7 +153,7 @@
       "price_value": 20.0,
       "top_prize": "$5,000,000",
       "top_prize_value": 5000000.0,
-      "prizes_remaining": 0,
+      "prizes_remaining": 2,
       "odds": "1 in 2.9",
       "odds_value": 2.9
     },
@@ -395,7 +395,7 @@
       "price_value": 10.0,
       "top_prize": "$500",
       "top_prize_value": 500.0,
-      "prizes_remaining": 1751,
+      "prizes_remaining": 1601,
       "odds": "1 in 8.89",
       "odds_value": 8.89
     },
@@ -538,7 +538,7 @@
       "price_value": 5.0,
       "top_prize": "$500",
       "top_prize_value": 500.0,
-      "prizes_remaining": 418,
+      "prizes_remaining": 403,
       "odds": "1 in 9.78",
       "odds_value": 9.78
     },
@@ -802,7 +802,7 @@
       "price_value": 5.0,
       "top_prize": "$250,000",
       "top_prize_value": 250000.0,
-      "prizes_remaining": 4,
+      "prizes_remaining": 3,
       "odds": "1 in 3.81",
       "odds_value": 3.81
     },
@@ -827,6 +827,39 @@
       "prizes_remaining": 6,
       "odds": "1 in 4.66",
       "odds_value": 4.66
+    },
+    {
+      "name": "$50, $100 Or $500",
+      "game_number": "1655",
+      "price": "$10",
+      "price_value": 10.0,
+      "top_prize": "$500",
+      "top_prize_value": 500.0,
+      "prizes_remaining": 25799,
+      "odds": "1 in 8.89",
+      "odds_value": 8.89
+    },
+    {
+      "name": "Hot 7S",
+      "game_number": "1654",
+      "price": "$5",
+      "price_value": 5.0,
+      "top_prize": "$1,000,000",
+      "top_prize_value": 1000000.0,
+      "prizes_remaining": 4,
+      "odds": "1 in 3.94",
+      "odds_value": 3.94
+    },
+    {
+      "name": "Happy New Year 2027",
+      "game_number": "1653",
+      "price": "$2",
+      "price_value": 2.0,
+      "top_prize": "$50,000",
+      "top_prize_value": 50000.0,
+      "prizes_remaining": 5,
+      "odds": "1 in 4.36",
+      "odds_value": 4.36
     }
   ]
 }
